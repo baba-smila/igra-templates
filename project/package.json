@@ -3,11 +3,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "igra dev",
-    "run": "igra run",
-    "build": "igra build"
+    "dev": "node ./node_modules/@igrajs/cli/bin/igra.js dev",
+    "run": "node ./node_modules/@igrajs/cli/bin/igra.js run",
+    "build": "node ./node_modules/@igrajs/cli/bin/igra.js build"
   },
   "dependencies": {
     "@igrajs/core": "^{{coreVersion}}"
+  },
+  "devDependencies": {
+    "@igrajs/cli": "latest"
   }
 }

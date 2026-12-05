@@ -9,7 +9,7 @@
       "webRoot": "${workspaceFolder}"
     },
     {
-      "name": "Run development mode",
+      "name": "Run dev mode",
       "type": "node-terminal",
       "request": "launch",
       "cwd": "${workspaceFolder}",
