@@ -11,6 +11,6 @@
     "@igrajs/core": "^{{coreVersion}}"
   },
   "devDependencies": {
-    "@igrajs/cli": "latest"
+    "@igrajs/cli": "next"
   }
 }
